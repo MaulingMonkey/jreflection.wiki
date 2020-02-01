@@ -19,7 +19,6 @@ There's a few of interest:
 
 ##### Codegen Visibility
 
-* [`@GuardedBy`](https://developer.android.com/reference/androidx/annotation/GuardedBy)
 * [`@Keep`](https://developer.android.com/reference/androidx/annotation/Keep) - might warn if missing in some JNI scenarios?
 * [`@RequiresApi`](https://developer.android.com/reference/androidx/annotation/RequiresApi) - docs?
 * [`@RequiresFeature`](https://developer.android.com/reference/androidx/annotation/RequiresFeature) - docs?
@@ -33,6 +32,7 @@ These annotations might be useful for generating or supressing Send/Sync
 
 * [`@AnyThread`](https://developer.android.com/reference/androidx/annotation/AnyThread)
 * [`@BinderThread`](https://developer.android.com/reference/androidx/annotation/BinderThread)
+* [`@GuardedBy`](https://developer.android.com/reference/androidx/annotation/GuardedBy) - the odd one out, akin to clang thread safety annotations...
 * [`@MainThread`](https://developer.android.com/reference/androidx/annotation/MainThread)
 * [`@UiThread`](https://developer.android.com/reference/androidx/annotation/UiThread)
 * [`@WorkerThread`](https://developer.android.com/reference/androidx/annotation/WorkerThread)

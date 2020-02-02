@@ -4,7 +4,17 @@
 
 Needed for [API Proposal: Types]
 
-### 2. No access to @Attributes
+### 2. Possible codegen changes based on actual attributes
+
+* [x] [ConstantValue](https://docs.oracle.com/javase/specs/jvms/se7/html/jvms-4.html#jvms-4.7.2) allows defining constants
+* [x] [Deprecated](https://docs.oracle.com/javase/specs/jvms/se7/html/jvms-4.html#jvms-4.7.15) allows marking `#[deprecated]`
+* [ ] [Exceptions](https://docs.oracle.com/javase/specs/jvms/se7/html/jvms-4.html#jvms-4.7.5) could allow eliminating `Result`s if the method can throw no exceptions?
+* [ ] [Signature](https://docs.oracle.com/javase/specs/jvms/se7/html/jvms-4.html#jvms-4.7.9) for generics info
+* [ ] [RuntimeVisibleAnnotations](https://docs.oracle.com/javase/specs/jvms/se7/html/jvms-4.html#jvms-4.7.16) for annotations
+* [ ] [RuntimeInvisibleAnnotations](https://docs.oracle.com/javase/specs/jvms/se7/html/jvms-4.html#jvms-4.7.17) for annotations
+
+
+### 3. No access to @Annotations
 
 There's a few of interest:
 
